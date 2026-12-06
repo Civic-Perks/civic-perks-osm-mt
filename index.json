@@ -1,0 +1,50 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "MT",
+  "name": "Malta"
+ },
+ "at": "2026-12-06T02:57:48Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 24766,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12578,
+   "bytes": 899818,
+   "south": 35.7862,
+   "north": 35.9019
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12188,
+   "bytes": 854924,
+   "south": 35.9018,
+   "north": 37.4989
+  }
+ ],
+ "bytes": 1754742,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cells": 413,
+ "cities": {
+  "count": 690,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 690,
+    "bytes": 50539,
+    "south": 35.8094,
+    "north": 36.0784
+   }
+  ],
+  "bytes": 50539,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-mt",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
