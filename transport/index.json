@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "MT",
+  "name": "Malta"
+ },
+ "at": "2026-12-22T09:30:08Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 3183,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 3183,
+   "bytes": 633474,
+   "south": 35.8072,
+   "north": 37.4989
+  }
+ ],
+ "bytes": 633474,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 317,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 317,
+    "bytes": 369911
+   }
+  ],
+  "bytes": 369911,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
